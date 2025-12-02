@@ -1,0 +1,5 @@
+# All-in-One 도메인 체커 - 필수 라이브러리
+# 설치 명령어: pip install -r requirements.txt
+
+PyQt5>=5.15.0          # GUI 프레임워크
+python-whois>=0.8.0    # WHOIS 도메인 조회 라이브러리
